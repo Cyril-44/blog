@@ -226,13 +226,10 @@ mjx-mo > mjx-c, mjx-mi > mjx-c, mjx-mn > mjx-c, mjx-ms > mjx-c, mjx-mtext > mjx-
 
 mjx-stretchy-h {
   clip-path: padding-box polygon(0 -2px, 100% -2px, 100% calc(100% + 2px), 0 calc(100% + 2px));
-  display: inline-block;
 }
 
 mjx-stretchy-v {
   clip-path: padding-box polygon(-2px 0, calc(100% + 2px) 0, calc(100% + 2px) 100%, -2px 100%);
-  display: inline-block;
-  text-align: center;
 }
 
 mjx-container [space="1"] {
@@ -423,6 +420,11 @@ mjx-break[size="5"] {
   letter-spacing: -0.667em;
 }
 
+mjx-TeXAtom {
+  display: inline-block;
+  text-align: left;
+}
+
 mjx-mi {
   display: inline-block;
   text-align: left;
@@ -437,78 +439,6 @@ mjx-c {
 mjx-utext {
   display: inline-block;
   padding: .75em 0 .2em 0;
-}
-
-mjx-mo {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
-  display: inline-block;
-  width: 0;
-  text-align: right;
-}
-
-mjx-stretchy-h > mjx-ext {
-  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
-  width: 100%;
-  border: 0px solid transparent;
-  box-sizing: border-box;
-  text-align: left;
-}
-
-mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
-  display: block;
-  height: 0;
-  margin: 0 auto;
-}
-
-mjx-stretchy-v > mjx-ext > mjx-spacer {
-  display: block;
-}
-
-mjx-stretchy-v > mjx-ext {
-  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
-  height: 100%;
-  border: 0.1px solid transparent;
-  box-sizing: border-box;
-  white-space: pre;
-}
-
-mjx-mark {
-  display: inline-block;
-  height: 0;
-}
-
-mjx-mn {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-TeXAtom {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msub {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msubsup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-script {
-  display: inline-block;
-  padding-right: .05em;
-  padding-left: .033em;
-}
-
-mjx-script > mjx-spacer {
-  display: block;
 }
 
 mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
@@ -1497,6 +1427,165 @@ mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
   src: url("https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/chtml/woff2/mjx-ncm-sb.woff2") format("woff2");
 }
 
+mjx-c.mjx-c2115.NCM-DS {
+  padding: 0.685em 0.722em 0.019em 0;
+}
+
+mjx-c.mjx-c1D672.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D691.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D692.NCM-M {
+  padding: 0.605em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D694.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68E.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D697.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D673.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69B.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D67C.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D695.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69D.NCM-M {
+  padding: 0.554em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D698.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c2E.NCM-M {
+  padding: 0.125em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A2.NCM-M {
+  padding: 0.431em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D699.NCM-M {
+  padding: 0.437em 0.525em 0.222em 0;
+}
+
+mjx-c.mjx-cEC.NCM-ML {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A1.NCM-M {
+  padding: 0.431em 0.525em 0 0;
+}
+
+
+
+
+mjx-mo {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-stretchy-h {
+  display: inline-block;
+}
+
+mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
+  display: inline-block;
+  width: 0;
+  text-align: right;
+}
+
+mjx-stretchy-h > mjx-ext {
+  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
+  width: 100%;
+  border: 0px solid transparent;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+mjx-stretchy-v {
+  display: inline-block;
+  text-align: center;
+}
+
+mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
+  display: block;
+  height: 0;
+  margin: 0 auto;
+}
+
+mjx-stretchy-v > mjx-ext > mjx-spacer {
+  display: block;
+}
+
+mjx-stretchy-v > mjx-ext {
+  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
+  height: 100%;
+  border: 0.1px solid transparent;
+  box-sizing: border-box;
+  white-space: pre;
+}
+
+mjx-mark {
+  display: inline-block;
+  height: 0;
+}
+
+mjx-mn {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msub {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msubsup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-script {
+  display: inline-block;
+  padding-right: .05em;
+  padding-left: .033em;
+}
+
+mjx-script > mjx-spacer {
+  display: block;
+}
+
 mjx-c.mjx-c1D44F {
   padding: 0.694em 0.429em 0.011em 0;
 }
@@ -1601,10 +1690,6 @@ mjx-c.mjx-c2208 {
   padding: 0.543em 0.667em 0.043em 0;
 }
 
-mjx-c.mjx-c2115.NCM-DS {
-  padding: 0.685em 0.722em 0.019em 0;
-}
-
 mjx-c.mjx-c29 {
   padding: 0.748em 0.389em 0.248em 0;
 }
@@ -1652,7 +1737,6 @@ mjx-c.mjx-c7B {
 mjx-c.mjx-c7D {
   padding: 0.75em 0.5em 0.25em 0;
 }
-
 
 
 
@@ -1951,14 +2035,6 @@ mjx-c.mjx-c2B.NCM-M {
   padding: 0.531em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D69D.NCM-M {
-  padding: 0.554em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D698.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c5B {
   padding: 0.75em 0.278em 0.25em 0;
 }
@@ -2025,14 +2101,6 @@ mjx-c.mjx-c1D693.NCM-M {
 
 mjx-c.mjx-c1D69E.NCM-M {
   padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D69B.NCM-M {
-  padding: 0.437em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D6A2.NCM-M {
-  padding: 0.431em 0.525em 0.228em 0;
 }
 
 mjx-c.mjx-c39 {
@@ -2327,18 +2395,6 @@ mjx-c.mjx-c1D68F.NCM-M {
   padding: 0.617em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D695.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D692.NCM-M {
-  padding: 0.605em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D699.NCM-M {
-  padding: 0.437em 0.525em 0.222em 0;
-}
-
 mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
@@ -2359,20 +2415,8 @@ mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
-mjx-c.mjx-c1D68E.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D68C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D697.NCM-M {
-  padding: 0.437em 0.525em 0 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -2409,10 +2453,6 @@ mjx-c.mjx-c221E {
 
 mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
-}
-
-mjx-c.mjx-c1D691.NCM-M {
-  padding: 0.611em 0.525em 0 0;
 }
 
 mjx-c.mjx-c1D438 {
@@ -2803,13 +2843,10 @@ mjx-mo > mjx-c, mjx-mi > mjx-c, mjx-mn > mjx-c, mjx-ms > mjx-c, mjx-mtext > mjx-
 
 mjx-stretchy-h {
   clip-path: padding-box polygon(0 -2px, 100% -2px, 100% calc(100% + 2px), 0 calc(100% + 2px));
-  display: inline-block;
 }
 
 mjx-stretchy-v {
   clip-path: padding-box polygon(-2px 0, calc(100% + 2px) 0, calc(100% + 2px) 100%, -2px 100%);
-  display: inline-block;
-  text-align: center;
 }
 
 mjx-container [space="1"] {
@@ -3000,6 +3037,11 @@ mjx-break[size="5"] {
   letter-spacing: -0.667em;
 }
 
+mjx-TeXAtom {
+  display: inline-block;
+  text-align: left;
+}
+
 mjx-mi {
   display: inline-block;
   text-align: left;
@@ -3014,78 +3056,6 @@ mjx-c {
 mjx-utext {
   display: inline-block;
   padding: .75em 0 .2em 0;
-}
-
-mjx-mo {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
-  display: inline-block;
-  width: 0;
-  text-align: right;
-}
-
-mjx-stretchy-h > mjx-ext {
-  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
-  width: 100%;
-  border: 0px solid transparent;
-  box-sizing: border-box;
-  text-align: left;
-}
-
-mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
-  display: block;
-  height: 0;
-  margin: 0 auto;
-}
-
-mjx-stretchy-v > mjx-ext > mjx-spacer {
-  display: block;
-}
-
-mjx-stretchy-v > mjx-ext {
-  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
-  height: 100%;
-  border: 0.1px solid transparent;
-  box-sizing: border-box;
-  white-space: pre;
-}
-
-mjx-mark {
-  display: inline-block;
-  height: 0;
-}
-
-mjx-mn {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-TeXAtom {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msub {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msubsup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-script {
-  display: inline-block;
-  padding-right: .05em;
-  padding-left: .033em;
-}
-
-mjx-script > mjx-spacer {
-  display: block;
 }
 
 mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
@@ -4074,6 +4044,165 @@ mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
   src: url("https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/chtml/woff2/mjx-ncm-sb.woff2") format("woff2");
 }
 
+mjx-c.mjx-c2115.NCM-DS {
+  padding: 0.685em 0.722em 0.019em 0;
+}
+
+mjx-c.mjx-c1D672.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D691.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D692.NCM-M {
+  padding: 0.605em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D694.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68E.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D697.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D673.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69B.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D67C.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D695.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69D.NCM-M {
+  padding: 0.554em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D698.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c2E.NCM-M {
+  padding: 0.125em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A2.NCM-M {
+  padding: 0.431em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D699.NCM-M {
+  padding: 0.437em 0.525em 0.222em 0;
+}
+
+mjx-c.mjx-cEC.NCM-ML {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A1.NCM-M {
+  padding: 0.431em 0.525em 0 0;
+}
+
+
+
+
+mjx-mo {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-stretchy-h {
+  display: inline-block;
+}
+
+mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
+  display: inline-block;
+  width: 0;
+  text-align: right;
+}
+
+mjx-stretchy-h > mjx-ext {
+  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
+  width: 100%;
+  border: 0px solid transparent;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+mjx-stretchy-v {
+  display: inline-block;
+  text-align: center;
+}
+
+mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
+  display: block;
+  height: 0;
+  margin: 0 auto;
+}
+
+mjx-stretchy-v > mjx-ext > mjx-spacer {
+  display: block;
+}
+
+mjx-stretchy-v > mjx-ext {
+  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
+  height: 100%;
+  border: 0.1px solid transparent;
+  box-sizing: border-box;
+  white-space: pre;
+}
+
+mjx-mark {
+  display: inline-block;
+  height: 0;
+}
+
+mjx-mn {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msub {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msubsup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-script {
+  display: inline-block;
+  padding-right: .05em;
+  padding-left: .033em;
+}
+
+mjx-script > mjx-spacer {
+  display: block;
+}
+
 mjx-c.mjx-c1D44F {
   padding: 0.694em 0.429em 0.011em 0;
 }
@@ -4178,10 +4307,6 @@ mjx-c.mjx-c2208 {
   padding: 0.543em 0.667em 0.043em 0;
 }
 
-mjx-c.mjx-c2115.NCM-DS {
-  padding: 0.685em 0.722em 0.019em 0;
-}
-
 mjx-c.mjx-c29 {
   padding: 0.748em 0.389em 0.248em 0;
 }
@@ -4229,7 +4354,6 @@ mjx-c.mjx-c7B {
 mjx-c.mjx-c7D {
   padding: 0.75em 0.5em 0.25em 0;
 }
-
 
 
 
@@ -4528,14 +4652,6 @@ mjx-c.mjx-c2B.NCM-M {
   padding: 0.531em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D69D.NCM-M {
-  padding: 0.554em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D698.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c5B {
   padding: 0.75em 0.278em 0.25em 0;
 }
@@ -4602,14 +4718,6 @@ mjx-c.mjx-c1D693.NCM-M {
 
 mjx-c.mjx-c1D69E.NCM-M {
   padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D69B.NCM-M {
-  padding: 0.437em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D6A2.NCM-M {
-  padding: 0.431em 0.525em 0.228em 0;
 }
 
 mjx-c.mjx-c39 {
@@ -4904,18 +5012,6 @@ mjx-c.mjx-c1D68F.NCM-M {
   padding: 0.617em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D695.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D692.NCM-M {
-  padding: 0.605em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D699.NCM-M {
-  padding: 0.437em 0.525em 0.222em 0;
-}
-
 mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
@@ -4936,20 +5032,8 @@ mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
-mjx-c.mjx-c1D68E.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D68C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D697.NCM-M {
-  padding: 0.437em 0.525em 0 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -4986,10 +5070,6 @@ mjx-c.mjx-c221E {
 
 mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
-}
-
-mjx-c.mjx-c1D691.NCM-M {
-  padding: 0.611em 0.525em 0 0;
 }
 
 mjx-c.mjx-c1D438 {
@@ -5481,6 +5561,12 @@ mjx-c.mjx-c1D461 {
 
 
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
+
+
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -5501,102 +5587,58 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
 
 
-
-
-
-
-mjx-c.mjx-c2124.NCM-DS {
-  padding: 0.685em 0.666em 0 0;
+mjx-c.mjx-c2A7D {
+  padding: 0.634em 0.778em 0.134em 0;
 }
 
-mjx-c.mjx-c2217 {
-  padding: 0.462em 0.5em 0 0;
+mjx-c.mjx-c1D464 {
+  padding: 0.442em 0.716em 0.011em 0;
 }
 
-mjx-c.mjx-c2C6 {
-  padding: 0.694em 0.5em 0 0;
-}
-
-mjx-c.mjx-c1D716 {
-  padding: 0.431em 0.406em 0.011em 0;
+mjx-c.mjx-c1D43E {
+  padding: 0.684em 0.889em 0 0;
 }
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
 }
 
-mjx-c.mjx-c66 {
-  padding: 0.705em 0.357em 0 0;
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
 }
 
-mjx-c.mjx-c20 {
-  padding: 0 0.332em 0 0;
+mjx-c.mjx-c1D7F6.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D68B.NCM-M {
+  padding: 0.611em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D7F7.NCM-M {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c57 {
+  padding: 0.683em 1.028em 0.022em 0;
 }
 
 mjx-c.mjx-c68 {
   padding: 0.694em 0.556em 0 0;
 }
 
-mjx-c.mjx-c77 {
-  padding: 0.431em 0.722em 0.011em 0;
+mjx-c.mjx-c20 {
+  padding: 0 0.332em 0 0;
 }
 
-mjx-c.mjx-c1D70F {
-  padding: 0.431em 0.511em 0.012em 0;
-}
-
-mjx-c.mjx-c1D70E {
-  padding: 0.431em 0.571em 0.011em 0;
-}
-
-mjx-c.mjx-c27F8 {
-  padding: 0.52em 1.457em 0.02em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c2229 {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c22C2 {
-  padding: 0.772em 0.833em 0.25em 0;
-}
-
-mjx-c.mjx-c2205.NCM-V {
-  padding: 0.597em 0.778em 0.097em 0;
-}
-
-mjx-c.mjx-c22C3 {
-  padding: 0.75em 0.833em 0.272em 0;
-}
-
-mjx-c.mjx-c41 {
-  padding: 0.716em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2A7D {
-  padding: 0.634em 0.778em 0.134em 0;
-}
-
-mjx-c.mjx-c1D443 {
-  padding: 0.683em 0.754em 0 0;
-}
-
-mjx-c.mjx-c220F {
-  padding: 0.75em 0.944em 0.25em 0;
+mjx-c.mjx-c62 {
+  padding: 0.694em 0.556em 0.011em 0;
 }
 
 
@@ -5619,36 +5661,68 @@ mjx-c.mjx-c2228 {
 
 
 
-mjx-c.mjx-c1D464 {
-  padding: 0.442em 0.716em 0.011em 0;
+mjx-c.mjx-c2124.NCM-DS {
+  padding: 0.685em 0.666em 0 0;
 }
 
-mjx-c.mjx-c1D43E {
-  padding: 0.684em 0.889em 0 0;
+mjx-c.mjx-c2217 {
+  padding: 0.462em 0.5em 0 0;
 }
 
-mjx-c.mjx-c1D6A1.NCM-M {
-  padding: 0.431em 0.525em 0 0;
+mjx-c.mjx-c2C6 {
+  padding: 0.694em 0.5em 0 0;
 }
 
-mjx-c.mjx-c1D7F6.NCM-M {
-  padding: 0.622em 0.525em 0.011em 0;
+mjx-c.mjx-c1D716 {
+  padding: 0.431em 0.406em 0.011em 0;
 }
 
-mjx-c.mjx-c1D68B.NCM-M {
-  padding: 0.611em 0.525em 0.006em 0;
+mjx-c.mjx-c66 {
+  padding: 0.705em 0.357em 0 0;
 }
 
-mjx-c.mjx-c1D7F7.NCM-M {
-  padding: 0.622em 0.525em 0 0;
+mjx-c.mjx-c77 {
+  padding: 0.431em 0.722em 0.011em 0;
 }
 
-mjx-c.mjx-c57 {
-  padding: 0.683em 1.028em 0.022em 0;
+mjx-c.mjx-c1D70F {
+  padding: 0.431em 0.511em 0.012em 0;
 }
 
-mjx-c.mjx-c62 {
-  padding: 0.694em 0.556em 0.011em 0;
+mjx-c.mjx-c1D70E {
+  padding: 0.431em 0.571em 0.011em 0;
+}
+
+mjx-c.mjx-c27F8 {
+  padding: 0.52em 1.457em 0.02em 0;
+}
+
+mjx-c.mjx-c2229 {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c22C2 {
+  padding: 0.772em 0.833em 0.25em 0;
+}
+
+mjx-c.mjx-c2205.NCM-V {
+  padding: 0.597em 0.778em 0.097em 0;
+}
+
+mjx-c.mjx-c22C3 {
+  padding: 0.75em 0.833em 0.272em 0;
+}
+
+mjx-c.mjx-c41 {
+  padding: 0.716em 0.75em 0 0;
+}
+
+mjx-c.mjx-c1D443 {
+  padding: 0.683em 0.754em 0 0;
+}
+
+mjx-c.mjx-c220F {
+  padding: 0.75em 0.944em 0.25em 0;
 }
 
 
@@ -5667,10 +5741,6 @@ mjx-c.mjx-c29.NCM-M {
 
 mjx-c.mjx-c76 {
   padding: 0.431em 0.528em 0.011em 0;
-}
-
-mjx-c.mjx-c1D69C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3F {
@@ -5783,13 +5853,10 @@ mjx-mo > mjx-c, mjx-mi > mjx-c, mjx-mn > mjx-c, mjx-ms > mjx-c, mjx-mtext > mjx-
 
 mjx-stretchy-h {
   clip-path: padding-box polygon(0 -2px, 100% -2px, 100% calc(100% + 2px), 0 calc(100% + 2px));
-  display: inline-block;
 }
 
 mjx-stretchy-v {
   clip-path: padding-box polygon(-2px 0, calc(100% + 2px) 0, calc(100% + 2px) 100%, -2px 100%);
-  display: inline-block;
-  text-align: center;
 }
 
 mjx-container [space="1"] {
@@ -5980,6 +6047,11 @@ mjx-break[size="5"] {
   letter-spacing: -0.667em;
 }
 
+mjx-TeXAtom {
+  display: inline-block;
+  text-align: left;
+}
+
 mjx-mi {
   display: inline-block;
   text-align: left;
@@ -5994,78 +6066,6 @@ mjx-c {
 mjx-utext {
   display: inline-block;
   padding: .75em 0 .2em 0;
-}
-
-mjx-mo {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
-  display: inline-block;
-  width: 0;
-  text-align: right;
-}
-
-mjx-stretchy-h > mjx-ext {
-  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
-  width: 100%;
-  border: 0px solid transparent;
-  box-sizing: border-box;
-  text-align: left;
-}
-
-mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
-  display: block;
-  height: 0;
-  margin: 0 auto;
-}
-
-mjx-stretchy-v > mjx-ext > mjx-spacer {
-  display: block;
-}
-
-mjx-stretchy-v > mjx-ext {
-  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
-  height: 100%;
-  border: 0.1px solid transparent;
-  box-sizing: border-box;
-  white-space: pre;
-}
-
-mjx-mark {
-  display: inline-block;
-  height: 0;
-}
-
-mjx-mn {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-TeXAtom {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msub {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msubsup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-script {
-  display: inline-block;
-  padding-right: .05em;
-  padding-left: .033em;
-}
-
-mjx-script > mjx-spacer {
-  display: block;
 }
 
 mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
@@ -7054,6 +7054,165 @@ mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
   src: url("https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/chtml/woff2/mjx-ncm-sb.woff2") format("woff2");
 }
 
+mjx-c.mjx-c2115.NCM-DS {
+  padding: 0.685em 0.722em 0.019em 0;
+}
+
+mjx-c.mjx-c1D672.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D691.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D692.NCM-M {
+  padding: 0.605em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D694.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68E.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D697.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D673.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69B.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D67C.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D695.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69D.NCM-M {
+  padding: 0.554em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D698.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c2E.NCM-M {
+  padding: 0.125em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A2.NCM-M {
+  padding: 0.431em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D699.NCM-M {
+  padding: 0.437em 0.525em 0.222em 0;
+}
+
+mjx-c.mjx-cEC.NCM-ML {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A1.NCM-M {
+  padding: 0.431em 0.525em 0 0;
+}
+
+
+
+
+mjx-mo {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-stretchy-h {
+  display: inline-block;
+}
+
+mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
+  display: inline-block;
+  width: 0;
+  text-align: right;
+}
+
+mjx-stretchy-h > mjx-ext {
+  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
+  width: 100%;
+  border: 0px solid transparent;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+mjx-stretchy-v {
+  display: inline-block;
+  text-align: center;
+}
+
+mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
+  display: block;
+  height: 0;
+  margin: 0 auto;
+}
+
+mjx-stretchy-v > mjx-ext > mjx-spacer {
+  display: block;
+}
+
+mjx-stretchy-v > mjx-ext {
+  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
+  height: 100%;
+  border: 0.1px solid transparent;
+  box-sizing: border-box;
+  white-space: pre;
+}
+
+mjx-mark {
+  display: inline-block;
+  height: 0;
+}
+
+mjx-mn {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msub {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msubsup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-script {
+  display: inline-block;
+  padding-right: .05em;
+  padding-left: .033em;
+}
+
+mjx-script > mjx-spacer {
+  display: block;
+}
+
 mjx-c.mjx-c1D44F {
   padding: 0.694em 0.429em 0.011em 0;
 }
@@ -7158,10 +7317,6 @@ mjx-c.mjx-c2208 {
   padding: 0.543em 0.667em 0.043em 0;
 }
 
-mjx-c.mjx-c2115.NCM-DS {
-  padding: 0.685em 0.722em 0.019em 0;
-}
-
 mjx-c.mjx-c29 {
   padding: 0.748em 0.389em 0.248em 0;
 }
@@ -7209,7 +7364,6 @@ mjx-c.mjx-c7B {
 mjx-c.mjx-c7D {
   padding: 0.75em 0.5em 0.25em 0;
 }
-
 
 
 
@@ -7508,14 +7662,6 @@ mjx-c.mjx-c2B.NCM-M {
   padding: 0.531em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D69D.NCM-M {
-  padding: 0.554em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D698.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c5B {
   padding: 0.75em 0.278em 0.25em 0;
 }
@@ -7582,14 +7728,6 @@ mjx-c.mjx-c1D693.NCM-M {
 
 mjx-c.mjx-c1D69E.NCM-M {
   padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D69B.NCM-M {
-  padding: 0.437em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D6A2.NCM-M {
-  padding: 0.431em 0.525em 0.228em 0;
 }
 
 mjx-c.mjx-c39 {
@@ -7884,18 +8022,6 @@ mjx-c.mjx-c1D68F.NCM-M {
   padding: 0.617em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D695.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D692.NCM-M {
-  padding: 0.605em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D699.NCM-M {
-  padding: 0.437em 0.525em 0.222em 0;
-}
-
 mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
@@ -7916,20 +8042,8 @@ mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
-mjx-c.mjx-c1D68E.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D68C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D697.NCM-M {
-  padding: 0.437em 0.525em 0 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -7966,10 +8080,6 @@ mjx-c.mjx-c221E {
 
 mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
-}
-
-mjx-c.mjx-c1D691.NCM-M {
-  padding: 0.611em 0.525em 0 0;
 }
 
 mjx-c.mjx-c1D438 {
@@ -8461,37 +8571,9 @@ mjx-c.mjx-c1D461 {
 
 
 
-mjx-c.mjx-c6B {
-  padding: 0.694em 0.528em 0 0;
-}
-
-mjx-c.mjx-c2D {
-  padding: 0.245em 0.333em 0 0;
-}
-
-mjx-c.mjx-c54 {
-  padding: 0.677em 0.722em 0 0;
-}
-
-mjx-c.mjx-c210E {
-  padding: 0.694em 0.576em 0.011em 0;
-}
-
-mjx-c.mjx-c2F {
-  padding: 0.75em 0.5em 0.25em 0;
-}
-
 mjx-c.mjx-c2192 {
   padding: 0.51em 1em 0.01em 0;
 }
-
-mjx-c.mjx-c1D45C {
-  padding: 0.442em 0.485em 0.011em 0;
-}
-
-
-
-
 
 </style><h2 id="介绍">介绍</h2> <p>树上莫队，是指有多个询问树上路径相关的问题时的一种离线处理方法。</p> <p>其核心思想在于，将树拍成一个序列，每一条路径都可以用这个序列中的一段区间来表示。</p> <p>具体的，我们考虑树的括号序列。也就是一进一出各记录一次的序列。然后，一段区间中如果一个点出现了奇数次，那么就记入答案贡献；否则就不计入。</p> <h2 id="例题">例题</h2> <h3 id="Frequency-Query-on-Tree"><a target="_blank" rel="noopener" href="https://atcoder.jp/contests/abc477/tasks/abc477_g">Frequency Query on Tree</a></h3> <p>这道题要你求路…</p>
         </div>
@@ -8617,13 +8699,10 @@ mjx-mo > mjx-c, mjx-mi > mjx-c, mjx-mn > mjx-c, mjx-ms > mjx-c, mjx-mtext > mjx-
 
 mjx-stretchy-h {
   clip-path: padding-box polygon(0 -2px, 100% -2px, 100% calc(100% + 2px), 0 calc(100% + 2px));
-  display: inline-block;
 }
 
 mjx-stretchy-v {
   clip-path: padding-box polygon(-2px 0, calc(100% + 2px) 0, calc(100% + 2px) 100%, -2px 100%);
-  display: inline-block;
-  text-align: center;
 }
 
 mjx-container [space="1"] {
@@ -8814,6 +8893,11 @@ mjx-break[size="5"] {
   letter-spacing: -0.667em;
 }
 
+mjx-TeXAtom {
+  display: inline-block;
+  text-align: left;
+}
+
 mjx-mi {
   display: inline-block;
   text-align: left;
@@ -8828,78 +8912,6 @@ mjx-c {
 mjx-utext {
   display: inline-block;
   padding: .75em 0 .2em 0;
-}
-
-mjx-mo {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
-  display: inline-block;
-  width: 0;
-  text-align: right;
-}
-
-mjx-stretchy-h > mjx-ext {
-  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
-  width: 100%;
-  border: 0px solid transparent;
-  box-sizing: border-box;
-  text-align: left;
-}
-
-mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
-  display: block;
-  height: 0;
-  margin: 0 auto;
-}
-
-mjx-stretchy-v > mjx-ext > mjx-spacer {
-  display: block;
-}
-
-mjx-stretchy-v > mjx-ext {
-  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
-  height: 100%;
-  border: 0.1px solid transparent;
-  box-sizing: border-box;
-  white-space: pre;
-}
-
-mjx-mark {
-  display: inline-block;
-  height: 0;
-}
-
-mjx-mn {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-TeXAtom {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msub {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msubsup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-script {
-  display: inline-block;
-  padding-right: .05em;
-  padding-left: .033em;
-}
-
-mjx-script > mjx-spacer {
-  display: block;
 }
 
 mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
@@ -9888,6 +9900,165 @@ mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
   src: url("https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/chtml/woff2/mjx-ncm-sb.woff2") format("woff2");
 }
 
+mjx-c.mjx-c2115.NCM-DS {
+  padding: 0.685em 0.722em 0.019em 0;
+}
+
+mjx-c.mjx-c1D672.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D691.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D692.NCM-M {
+  padding: 0.605em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D694.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68E.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D697.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D673.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69B.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D67C.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D695.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69D.NCM-M {
+  padding: 0.554em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D698.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c2E.NCM-M {
+  padding: 0.125em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A2.NCM-M {
+  padding: 0.431em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D699.NCM-M {
+  padding: 0.437em 0.525em 0.222em 0;
+}
+
+mjx-c.mjx-cEC.NCM-ML {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A1.NCM-M {
+  padding: 0.431em 0.525em 0 0;
+}
+
+
+
+
+mjx-mo {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-stretchy-h {
+  display: inline-block;
+}
+
+mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
+  display: inline-block;
+  width: 0;
+  text-align: right;
+}
+
+mjx-stretchy-h > mjx-ext {
+  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
+  width: 100%;
+  border: 0px solid transparent;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+mjx-stretchy-v {
+  display: inline-block;
+  text-align: center;
+}
+
+mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
+  display: block;
+  height: 0;
+  margin: 0 auto;
+}
+
+mjx-stretchy-v > mjx-ext > mjx-spacer {
+  display: block;
+}
+
+mjx-stretchy-v > mjx-ext {
+  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
+  height: 100%;
+  border: 0.1px solid transparent;
+  box-sizing: border-box;
+  white-space: pre;
+}
+
+mjx-mark {
+  display: inline-block;
+  height: 0;
+}
+
+mjx-mn {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msub {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msubsup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-script {
+  display: inline-block;
+  padding-right: .05em;
+  padding-left: .033em;
+}
+
+mjx-script > mjx-spacer {
+  display: block;
+}
+
 mjx-c.mjx-c1D44F {
   padding: 0.694em 0.429em 0.011em 0;
 }
@@ -9992,10 +10163,6 @@ mjx-c.mjx-c2208 {
   padding: 0.543em 0.667em 0.043em 0;
 }
 
-mjx-c.mjx-c2115.NCM-DS {
-  padding: 0.685em 0.722em 0.019em 0;
-}
-
 mjx-c.mjx-c29 {
   padding: 0.748em 0.389em 0.248em 0;
 }
@@ -10043,7 +10210,6 @@ mjx-c.mjx-c7B {
 mjx-c.mjx-c7D {
   padding: 0.75em 0.5em 0.25em 0;
 }
-
 
 
 
@@ -10342,14 +10508,6 @@ mjx-c.mjx-c2B.NCM-M {
   padding: 0.531em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D69D.NCM-M {
-  padding: 0.554em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D698.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c5B {
   padding: 0.75em 0.278em 0.25em 0;
 }
@@ -10416,14 +10574,6 @@ mjx-c.mjx-c1D693.NCM-M {
 
 mjx-c.mjx-c1D69E.NCM-M {
   padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D69B.NCM-M {
-  padding: 0.437em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D6A2.NCM-M {
-  padding: 0.431em 0.525em 0.228em 0;
 }
 
 mjx-c.mjx-c39 {
@@ -10718,18 +10868,6 @@ mjx-c.mjx-c1D68F.NCM-M {
   padding: 0.617em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D695.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D692.NCM-M {
-  padding: 0.605em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D699.NCM-M {
-  padding: 0.437em 0.525em 0.222em 0;
-}
-
 mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
@@ -10750,20 +10888,8 @@ mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
-mjx-c.mjx-c1D68E.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D68C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D697.NCM-M {
-  padding: 0.437em 0.525em 0 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -10800,10 +10926,6 @@ mjx-c.mjx-c221E {
 
 mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
-}
-
-mjx-c.mjx-c1D691.NCM-M {
-  padding: 0.611em 0.525em 0 0;
 }
 
 mjx-c.mjx-c1D438 {
@@ -11295,6 +11417,12 @@ mjx-c.mjx-c1D461 {
 
 
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
+
+
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -11315,102 +11443,58 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
 
 
-
-
-
-
-mjx-c.mjx-c2124.NCM-DS {
-  padding: 0.685em 0.666em 0 0;
+mjx-c.mjx-c2A7D {
+  padding: 0.634em 0.778em 0.134em 0;
 }
 
-mjx-c.mjx-c2217 {
-  padding: 0.462em 0.5em 0 0;
+mjx-c.mjx-c1D464 {
+  padding: 0.442em 0.716em 0.011em 0;
 }
 
-mjx-c.mjx-c2C6 {
-  padding: 0.694em 0.5em 0 0;
-}
-
-mjx-c.mjx-c1D716 {
-  padding: 0.431em 0.406em 0.011em 0;
+mjx-c.mjx-c1D43E {
+  padding: 0.684em 0.889em 0 0;
 }
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
 }
 
-mjx-c.mjx-c66 {
-  padding: 0.705em 0.357em 0 0;
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
 }
 
-mjx-c.mjx-c20 {
-  padding: 0 0.332em 0 0;
+mjx-c.mjx-c1D7F6.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D68B.NCM-M {
+  padding: 0.611em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D7F7.NCM-M {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c57 {
+  padding: 0.683em 1.028em 0.022em 0;
 }
 
 mjx-c.mjx-c68 {
   padding: 0.694em 0.556em 0 0;
 }
 
-mjx-c.mjx-c77 {
-  padding: 0.431em 0.722em 0.011em 0;
+mjx-c.mjx-c20 {
+  padding: 0 0.332em 0 0;
 }
 
-mjx-c.mjx-c1D70F {
-  padding: 0.431em 0.511em 0.012em 0;
-}
-
-mjx-c.mjx-c1D70E {
-  padding: 0.431em 0.571em 0.011em 0;
-}
-
-mjx-c.mjx-c27F8 {
-  padding: 0.52em 1.457em 0.02em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c2229 {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c22C2 {
-  padding: 0.772em 0.833em 0.25em 0;
-}
-
-mjx-c.mjx-c2205.NCM-V {
-  padding: 0.597em 0.778em 0.097em 0;
-}
-
-mjx-c.mjx-c22C3 {
-  padding: 0.75em 0.833em 0.272em 0;
-}
-
-mjx-c.mjx-c41 {
-  padding: 0.716em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2A7D {
-  padding: 0.634em 0.778em 0.134em 0;
-}
-
-mjx-c.mjx-c1D443 {
-  padding: 0.683em 0.754em 0 0;
-}
-
-mjx-c.mjx-c220F {
-  padding: 0.75em 0.944em 0.25em 0;
+mjx-c.mjx-c62 {
+  padding: 0.694em 0.556em 0.011em 0;
 }
 
 
@@ -11433,36 +11517,68 @@ mjx-c.mjx-c2228 {
 
 
 
-mjx-c.mjx-c1D464 {
-  padding: 0.442em 0.716em 0.011em 0;
+mjx-c.mjx-c2124.NCM-DS {
+  padding: 0.685em 0.666em 0 0;
 }
 
-mjx-c.mjx-c1D43E {
-  padding: 0.684em 0.889em 0 0;
+mjx-c.mjx-c2217 {
+  padding: 0.462em 0.5em 0 0;
 }
 
-mjx-c.mjx-c1D6A1.NCM-M {
-  padding: 0.431em 0.525em 0 0;
+mjx-c.mjx-c2C6 {
+  padding: 0.694em 0.5em 0 0;
 }
 
-mjx-c.mjx-c1D7F6.NCM-M {
-  padding: 0.622em 0.525em 0.011em 0;
+mjx-c.mjx-c1D716 {
+  padding: 0.431em 0.406em 0.011em 0;
 }
 
-mjx-c.mjx-c1D68B.NCM-M {
-  padding: 0.611em 0.525em 0.006em 0;
+mjx-c.mjx-c66 {
+  padding: 0.705em 0.357em 0 0;
 }
 
-mjx-c.mjx-c1D7F7.NCM-M {
-  padding: 0.622em 0.525em 0 0;
+mjx-c.mjx-c77 {
+  padding: 0.431em 0.722em 0.011em 0;
 }
 
-mjx-c.mjx-c57 {
-  padding: 0.683em 1.028em 0.022em 0;
+mjx-c.mjx-c1D70F {
+  padding: 0.431em 0.511em 0.012em 0;
 }
 
-mjx-c.mjx-c62 {
-  padding: 0.694em 0.556em 0.011em 0;
+mjx-c.mjx-c1D70E {
+  padding: 0.431em 0.571em 0.011em 0;
+}
+
+mjx-c.mjx-c27F8 {
+  padding: 0.52em 1.457em 0.02em 0;
+}
+
+mjx-c.mjx-c2229 {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c22C2 {
+  padding: 0.772em 0.833em 0.25em 0;
+}
+
+mjx-c.mjx-c2205.NCM-V {
+  padding: 0.597em 0.778em 0.097em 0;
+}
+
+mjx-c.mjx-c22C3 {
+  padding: 0.75em 0.833em 0.272em 0;
+}
+
+mjx-c.mjx-c41 {
+  padding: 0.716em 0.75em 0 0;
+}
+
+mjx-c.mjx-c1D443 {
+  padding: 0.683em 0.754em 0 0;
+}
+
+mjx-c.mjx-c220F {
+  padding: 0.75em 0.944em 0.25em 0;
 }
 
 
@@ -11481,10 +11597,6 @@ mjx-c.mjx-c29.NCM-M {
 
 mjx-c.mjx-c76 {
   padding: 0.431em 0.528em 0.011em 0;
-}
-
-mjx-c.mjx-c1D69C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3F {
@@ -11519,37 +11631,11 @@ mjx-c.mjx-c1D6FC {
 
 
 
-mjx-c.mjx-c1D672.NCM-M {
-  padding: 0.622em 0.525em 0.011em 0;
-}
-
-mjx-c.mjx-c1D694.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D673.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D67C.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c2E.NCM-M {
-  padding: 0.125em 0.525em 0 0;
-}
-
-mjx-c.mjx-cEC.NCM-ML {
-  padding: 0.622em 0.525em 0 0;
-}
-
 
 
 mjx-c.mjx-c1D677.NCM-M {
   padding: 0.611em 0.525em 0 0;
 }
-
-
 
 
 
@@ -11697,13 +11783,10 @@ mjx-mo > mjx-c, mjx-mi > mjx-c, mjx-mn > mjx-c, mjx-ms > mjx-c, mjx-mtext > mjx-
 
 mjx-stretchy-h {
   clip-path: padding-box polygon(0 -2px, 100% -2px, 100% calc(100% + 2px), 0 calc(100% + 2px));
-  display: inline-block;
 }
 
 mjx-stretchy-v {
   clip-path: padding-box polygon(-2px 0, calc(100% + 2px) 0, calc(100% + 2px) 100%, -2px 100%);
-  display: inline-block;
-  text-align: center;
 }
 
 mjx-container [space="1"] {
@@ -11894,6 +11977,11 @@ mjx-break[size="5"] {
   letter-spacing: -0.667em;
 }
 
+mjx-TeXAtom {
+  display: inline-block;
+  text-align: left;
+}
+
 mjx-mi {
   display: inline-block;
   text-align: left;
@@ -11908,78 +11996,6 @@ mjx-c {
 mjx-utext {
   display: inline-block;
   padding: .75em 0 .2em 0;
-}
-
-mjx-mo {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
-  display: inline-block;
-  width: 0;
-  text-align: right;
-}
-
-mjx-stretchy-h > mjx-ext {
-  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
-  width: 100%;
-  border: 0px solid transparent;
-  box-sizing: border-box;
-  text-align: left;
-}
-
-mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
-  display: block;
-  height: 0;
-  margin: 0 auto;
-}
-
-mjx-stretchy-v > mjx-ext > mjx-spacer {
-  display: block;
-}
-
-mjx-stretchy-v > mjx-ext {
-  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
-  height: 100%;
-  border: 0.1px solid transparent;
-  box-sizing: border-box;
-  white-space: pre;
-}
-
-mjx-mark {
-  display: inline-block;
-  height: 0;
-}
-
-mjx-mn {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-TeXAtom {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msub {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-msubsup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-script {
-  display: inline-block;
-  padding-right: .05em;
-  padding-left: .033em;
-}
-
-mjx-script > mjx-spacer {
-  display: block;
 }
 
 mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
@@ -12968,6 +12984,165 @@ mjx-container[jax="CHTML"] > mjx-math.NCM-N[breakable] > * {
   src: url("https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.1.3/chtml/woff2/mjx-ncm-sb.woff2") format("woff2");
 }
 
+mjx-c.mjx-c2115.NCM-DS {
+  padding: 0.685em 0.722em 0.019em 0;
+}
+
+mjx-c.mjx-c1D672.NCM-M {
+  padding: 0.622em 0.525em 0.011em 0;
+}
+
+mjx-c.mjx-c1D691.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D692.NCM-M {
+  padding: 0.605em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D694.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D68E.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D697.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D673.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69B.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D67C.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D695.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D69C.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69D.NCM-M {
+  padding: 0.554em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D698.NCM-M {
+  padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c2E.NCM-M {
+  padding: 0.125em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A2.NCM-M {
+  padding: 0.431em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D699.NCM-M {
+  padding: 0.437em 0.525em 0.222em 0;
+}
+
+mjx-c.mjx-cEC.NCM-ML {
+  padding: 0.622em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D6A1.NCM-M {
+  padding: 0.431em 0.525em 0 0;
+}
+
+
+
+
+mjx-mo {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-stretchy-h {
+  display: inline-block;
+}
+
+mjx-stretchy-h > mjx-beg, mjx-stretchy-h > mjx-ext, mjx-stretchy-h > mjx-end, mjx-stretchy-h > mjx-mid {
+  display: inline-block;
+  width: 0;
+  text-align: right;
+}
+
+mjx-stretchy-h > mjx-ext {
+  clip-path: padding-box polygon(0 -1em, 100% -1em, 100% calc(100% + 1em), 0 calc(100% + 1em));
+  width: 100%;
+  border: 0px solid transparent;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+mjx-stretchy-v {
+  display: inline-block;
+  text-align: center;
+}
+
+mjx-stretchy-v > mjx-beg, mjx-stretchy-v > mjx-ext, mjx-stretchy-v > mjx-end, mjx-stretchy-v > mjx-mid {
+  display: block;
+  height: 0;
+  margin: 0 auto;
+}
+
+mjx-stretchy-v > mjx-ext > mjx-spacer {
+  display: block;
+}
+
+mjx-stretchy-v > mjx-ext {
+  clip-path: padding-box polygon(-1em 0, calc(100% + 1em) 0, calc(100% + 1em) 100%, -1em 100%);
+  height: 100%;
+  border: 0.1px solid transparent;
+  box-sizing: border-box;
+  white-space: pre;
+}
+
+mjx-mark {
+  display: inline-block;
+  height: 0;
+}
+
+mjx-mn {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msub {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-msubsup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-script {
+  display: inline-block;
+  padding-right: .05em;
+  padding-left: .033em;
+}
+
+mjx-script > mjx-spacer {
+  display: block;
+}
+
 mjx-c.mjx-c1D44F {
   padding: 0.694em 0.429em 0.011em 0;
 }
@@ -13072,10 +13247,6 @@ mjx-c.mjx-c2208 {
   padding: 0.543em 0.667em 0.043em 0;
 }
 
-mjx-c.mjx-c2115.NCM-DS {
-  padding: 0.685em 0.722em 0.019em 0;
-}
-
 mjx-c.mjx-c29 {
   padding: 0.748em 0.389em 0.248em 0;
 }
@@ -13123,7 +13294,6 @@ mjx-c.mjx-c7B {
 mjx-c.mjx-c7D {
   padding: 0.75em 0.5em 0.25em 0;
 }
-
 
 
 
@@ -13422,14 +13592,6 @@ mjx-c.mjx-c2B.NCM-M {
   padding: 0.531em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D69D.NCM-M {
-  padding: 0.554em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D698.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c5B {
   padding: 0.75em 0.278em 0.25em 0;
 }
@@ -13496,14 +13658,6 @@ mjx-c.mjx-c1D693.NCM-M {
 
 mjx-c.mjx-c1D69E.NCM-M {
   padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D69B.NCM-M {
-  padding: 0.437em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D6A2.NCM-M {
-  padding: 0.431em 0.525em 0.228em 0;
 }
 
 mjx-c.mjx-c39 {
@@ -13798,18 +13952,6 @@ mjx-c.mjx-c1D68F.NCM-M {
   padding: 0.617em 0.525em 0 0;
 }
 
-mjx-c.mjx-c1D695.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D692.NCM-M {
-  padding: 0.605em 0.525em 0 0;
-}
-
-mjx-c.mjx-c1D699.NCM-M {
-  padding: 0.437em 0.525em 0.222em 0;
-}
-
 mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
@@ -13830,20 +13972,8 @@ mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
-mjx-c.mjx-c1D68E.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D68C.NCM-M {
-  padding: 0.44em 0.525em 0.006em 0;
-}
-
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c1D697.NCM-M {
-  padding: 0.437em 0.525em 0 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -13880,10 +14010,6 @@ mjx-c.mjx-c221E {
 
 mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
-}
-
-mjx-c.mjx-c1D691.NCM-M {
-  padding: 0.611em 0.525em 0 0;
 }
 
 mjx-c.mjx-c1D438 {
