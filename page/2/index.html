@@ -1740,6 +1740,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -1889,6 +2031,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -1979,350 +2146,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -2399,8 +2222,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -2411,12 +2250,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -2431,8 +2298,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -2455,6 +2334,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -2467,8 +2350,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -2585,10 +2518,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -2613,8 +2542,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -2633,12 +2570,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -2665,20 +2598,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -2689,22 +2614,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -2938,18 +2938,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -2970,59 +2958,25 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
-
-
-mjx-c.mjx-c2A7D {
-  padding: 0.634em 0.778em 0.134em 0;
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
 }
 
-mjx-c.mjx-c1D464 {
-  padding: 0.442em 0.716em 0.011em 0;
-}
 
-mjx-c.mjx-c1D43E {
-  padding: 0.684em 0.889em 0 0;
-}
 
-mjx-c.mjx-c1D707 {
-  padding: 0.442em 0.603em 0.216em 0;
-}
 
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
-}
 
-mjx-c.mjx-c1D7F6.NCM-M {
-  padding: 0.622em 0.525em 0.011em 0;
-}
 
-mjx-c.mjx-c1D68B.NCM-M {
-  padding: 0.611em 0.525em 0.006em 0;
-}
 
-mjx-c.mjx-c1D7F7.NCM-M {
-  padding: 0.622em 0.525em 0 0;
-}
 
-mjx-c.mjx-c57 {
-  padding: 0.683em 1.028em 0.022em 0;
-}
-
-mjx-c.mjx-c68 {
-  padding: 0.694em 0.556em 0 0;
-}
-
-mjx-c.mjx-c20 {
-  padding: 0 0.332em 0 0;
-}
-
-mjx-c.mjx-c62 {
-  padding: 0.694em 0.556em 0.011em 0;
-}
 
 
 
@@ -3034,12 +2988,20 @@ mjx-c.mjx-c1D44C {
   padding: 0.683em 0.762em 0.001em 0;
 }
 
+mjx-c.mjx-c2A7D {
+  padding: 0.634em 0.778em 0.134em 0;
+}
+
 mjx-c.mjx-c2204 {
   padding: 0.789em 0.556em 0.105em 0;
 }
 
 mjx-c.mjx-c2228 {
   padding: 0.601em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
 }
 
 </style><h2 id="一、定义">一、定义</h2> <p>网络流是一个特殊的<strong>有向完全图</strong>，每一条边有一个限制，叫做“容量”。</p> <h4 id="在之后的讨论中，所有的“图”默认是有向图，特殊标注除外。">在之后的讨论中，所有的“图”默认是有向图，特殊标注除外。</h4> <table> <thead> <tr> <th style="text-align:center">约定符号</th> <th style="text-align:left">限定范围</th> </tr> </thead> <tbody> <tr> <td style="text-align:center"><mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="u,v" class="NCM-N"><mjx-mi data-latex="u"><mjx-c class="mjx-c1D462">𝑢</mjx-c></mjx-mi><mjx-mo data-latex=","><mjx-c class="mjx-c2C">,</mjx-c></mjx-mo><mjx-mi space="2" data-latex="v"><mjx-c class="mjx-c1D463">𝑣</mjx-c></mjx-mi></mjx-math></mjx-container></td> <td style="text-align:left">点</td> </tr> <tr> <td style="text-align:center"><mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="V" class="NCM-N"><mjx-mi data-latex="V"><mjx-c class="mjx-c1D449">𝑉</mjx-c></mjx-mi></mjx-math></mjx-container></td> <td style="text-align:left">图的点集</td> </tr> <tr> <td style="text-align:center"><mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="E" class="NCM-N"><mjx-mi data-latex="E"><mjx-c class="mjx-c1D438">𝐸</mjx-c></mjx-mi></mjx-math></mjx-container></td> <td style="text-align:left">图的边集</td> </tr> <tr> <td style="text-align:center"><mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="(u,v)" class="NCM-N"><mjx-mo data-latex="("><mjx-c class="mjx-c28">(</mjx-c></mjx-mo><mjx-mi data-latex="u"><mjx-c class="mjx-c1D462">𝑢</mjx-c></mjx-mi><mjx-mo data-latex=","><mjx-c class="mjx-c2C">,</mjx-c></mjx-mo><mjx-mi space="2" data-latex="v"><mjx-c class="mjx-c1D463">𝑣</mjx-c></mjx-mi><mjx-mo data-latex=")"><mjx-c class="mjx-c29">)</mjx-c></mjx-mo></mjx-math></mjx-container></td> <td style="text-align:left">图中的一条边 <mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="u \to v" breakable="true" class="NCM-N"><mjx-mi data-latex="u"><mjx-c class="mjx-c1D462">𝑢</mjx-c></mjx-mi><mjx-break size="4"> </mjx-break><mjx-mo data-latex="\to"><mjx-c class="mjx-c2192">→</mjx-c></mjx-mo><mjx-mi space="4" data-latex="v"><mjx-c class="mjx-c1D463">𝑣</mjx-c></mjx-mi></mjx-math></mjx-container></td> </tr> <tr>  <td style="text-align:left">二分图…</td></tr></tbody></table>
@@ -4636,6 +4598,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -4785,6 +4889,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -4875,350 +5004,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -5295,8 +5080,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -5307,12 +5108,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -5327,8 +5156,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -5351,6 +5192,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -5363,8 +5208,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -5481,10 +5376,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -5509,8 +5400,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -5529,12 +5428,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -5561,20 +5456,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -5585,22 +5472,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -5834,18 +5796,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -5866,15 +5816,53 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
+}
 
+
+
+
+
+
+
+
+
+
+
+mjx-c.mjx-c1D44B {
+  padding: 0.683em 0.851em 0 0;
+}
+
+mjx-c.mjx-c1D44C {
+  padding: 0.683em 0.762em 0.001em 0;
+}
 
 mjx-c.mjx-c2A7D {
   padding: 0.634em 0.778em 0.134em 0;
 }
+
+mjx-c.mjx-c2204 {
+  padding: 0.789em 0.556em 0.105em 0;
+}
+
+mjx-c.mjx-c2228 {
+  padding: 0.601em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
+}
+
+
 
 mjx-c.mjx-c1D464 {
   padding: 0.442em 0.716em 0.011em 0;
@@ -5886,10 +5874,6 @@ mjx-c.mjx-c1D43E {
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
 }
 
 mjx-c.mjx-c1D7F6.NCM-M {
@@ -7527,6 +7511,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -7676,6 +7802,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -7766,350 +7917,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -8186,8 +7993,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -8198,12 +8021,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -8218,8 +8069,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -8242,6 +8105,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -8254,8 +8121,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -8372,10 +8289,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -8400,8 +8313,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -8420,12 +8341,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -8452,20 +8369,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -8476,22 +8385,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -8725,18 +8709,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -8757,15 +8729,53 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
+}
 
+
+
+
+
+
+
+
+
+
+
+mjx-c.mjx-c1D44B {
+  padding: 0.683em 0.851em 0 0;
+}
+
+mjx-c.mjx-c1D44C {
+  padding: 0.683em 0.762em 0.001em 0;
+}
 
 mjx-c.mjx-c2A7D {
   padding: 0.634em 0.778em 0.134em 0;
 }
+
+mjx-c.mjx-c2204 {
+  padding: 0.789em 0.556em 0.105em 0;
+}
+
+mjx-c.mjx-c2228 {
+  padding: 0.601em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
+}
+
+
 
 mjx-c.mjx-c1D464 {
   padding: 0.442em 0.716em 0.011em 0;
@@ -8777,10 +8787,6 @@ mjx-c.mjx-c1D43E {
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
 }
 
 mjx-c.mjx-c1D7F6.NCM-M {
@@ -8809,24 +8815,6 @@ mjx-c.mjx-c20 {
 
 mjx-c.mjx-c62 {
   padding: 0.694em 0.556em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c1D44B {
-  padding: 0.683em 0.851em 0 0;
-}
-
-mjx-c.mjx-c1D44C {
-  padding: 0.683em 0.762em 0.001em 0;
-}
-
-mjx-c.mjx-c2204 {
-  padding: 0.789em 0.556em 0.105em 0;
-}
-
-mjx-c.mjx-c2228 {
-  padding: 0.601em 0.667em 0.02em 0;
 }
 
 
@@ -10489,6 +10477,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -10638,6 +10768,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -10728,350 +10883,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -11148,8 +10959,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -11160,12 +10987,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -11180,8 +11035,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -11204,6 +11071,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -11216,8 +11087,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -11334,10 +11255,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -11362,8 +11279,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -11382,12 +11307,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -11414,20 +11335,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -11438,22 +11351,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -11687,18 +11675,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -11719,8 +11695,16 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
 }
 
 </style><p>LCT, <mjx-container class="MathJax" jax="CHTML" overflow="overflow" style="font-size: 113.1%;"><mjx-math data-latex="\text{Link-Cut-Trees}" class="NCM-N"><mjx-mtext data-latex="\text{Link-Cut-Trees}"><mjx-c class="mjx-c4C" noic="true" style="padding-top: 0.705em;">L</mjx-c><mjx-c class="mjx-c69" noic="true" style="padding-top: 0.705em;">i</mjx-c><mjx-c class="mjx-c6E" noic="true" style="padding-top: 0.705em;">n</mjx-c><mjx-c class="mjx-c6B" noic="true" style="padding-top: 0.705em;">k</mjx-c><mjx-c class="mjx-c2D" noic="true" style="padding-top: 0.705em;">-</mjx-c><mjx-c class="mjx-c43" noic="true" style="padding-top: 0.705em;">C</mjx-c><mjx-c class="mjx-c75" noic="true" style="padding-top: 0.705em;">u</mjx-c><mjx-c class="mjx-c74" noic="true" style="padding-top: 0.705em;">t</mjx-c><mjx-c class="mjx-c2D" noic="true" style="padding-top: 0.705em;">-</mjx-c><mjx-c class="mjx-c54" noic="true" style="padding-top: 0.705em;">T</mjx-c><mjx-c class="mjx-c72" noic="true" style="padding-top: 0.705em;">r</mjx-c><mjx-c class="mjx-c65" noic="true" style="padding-top: 0.705em;">e</mjx-c><mjx-c class="mjx-c65" noic="true" style="padding-top: 0.705em;">e</mjx-c><mjx-c class="mjx-c73" style="padding-top: 0.705em;">s</mjx-c></mjx-mtext></mjx-math></mjx-container>，顾名思义就是支持增加和删除树上的一条边的数据结构。这个算法有着和 Splay 一样优异的均摊时间复杂度，每一次访问都会让树伸展得更加 <em>elegant</em>。</p> <h2 id="一、核心思想">一、核心思想</h2> <p>使用一颗平衡树来维护树上的一条链。多个链使用朴素方法连接起来，就得到了 LCT。</p> <h2 id="二、具体思路">二、具体思路</h2> <ol> <li> <blockquote> <p>假设我现在要维护一颗动态树，他是无根的。我现在想访问两点…</p></blockquote></li></ol>
@@ -13317,6 +13301,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -13466,6 +13592,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -13556,350 +13707,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -13976,8 +13783,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -13988,12 +13811,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -14008,8 +13859,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -14032,6 +13895,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -14044,8 +13911,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -14162,10 +14079,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -14190,8 +14103,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -14210,12 +14131,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -14242,20 +14159,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -14266,22 +14175,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -14515,18 +14499,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -14547,15 +14519,53 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
+}
 
+
+
+
+
+
+
+
+
+
+
+mjx-c.mjx-c1D44B {
+  padding: 0.683em 0.851em 0 0;
+}
+
+mjx-c.mjx-c1D44C {
+  padding: 0.683em 0.762em 0.001em 0;
+}
 
 mjx-c.mjx-c2A7D {
   padding: 0.634em 0.778em 0.134em 0;
 }
+
+mjx-c.mjx-c2204 {
+  padding: 0.789em 0.556em 0.105em 0;
+}
+
+mjx-c.mjx-c2228 {
+  padding: 0.601em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
+}
+
+
 
 mjx-c.mjx-c1D464 {
   padding: 0.442em 0.716em 0.011em 0;
@@ -14567,10 +14577,6 @@ mjx-c.mjx-c1D43E {
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
 }
 
 mjx-c.mjx-c1D7F6.NCM-M {
@@ -14599,24 +14605,6 @@ mjx-c.mjx-c20 {
 
 mjx-c.mjx-c62 {
   padding: 0.694em 0.556em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c1D44B {
-  padding: 0.683em 0.851em 0 0;
-}
-
-mjx-c.mjx-c1D44C {
-  padding: 0.683em 0.762em 0.001em 0;
-}
-
-mjx-c.mjx-c2204 {
-  padding: 0.789em 0.556em 0.105em 0;
-}
-
-mjx-c.mjx-c2228 {
-  padding: 0.601em 0.667em 0.02em 0;
 }
 
 
@@ -14687,10 +14675,6 @@ mjx-c.mjx-c220F {
 
 
 
-
-
-
-
 mjx-c.mjx-c28.NCM-M {
   padding: 0.694em 0.525em 0.082em 0;
 }
@@ -14706,6 +14690,10 @@ mjx-c.mjx-c76 {
 mjx-c.mjx-c3F {
   padding: 0.705em 0.472em 0 0;
 }
+
+
+
+
 
 
 
@@ -16319,6 +16307,148 @@ mjx-c.mjx-c7D {
 
 
 
+mjx-msup {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-munderover:not([limits="false"]) {
+  padding-top: .1em;
+}
+
+mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
+  display: block;
+}
+
+mjx-munder {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-over {
+  text-align: left;
+}
+
+mjx-munder:not([limits="false"]) {
+  display: inline-table;
+}
+
+mjx-munder > mjx-row {
+  text-align: left;
+}
+
+mjx-under {
+  padding-bottom: .1em;
+}
+
+mjx-mfrac {
+  display: inline-block;
+  text-align: left;
+}
+
+mjx-frac {
+  display: inline-block;
+  vertical-align: 0.17em;
+  padding: 0 .22em;
+}
+
+mjx-frac[type="d"] {
+  vertical-align: .04em;
+}
+
+mjx-frac[delims] {
+  padding: 0 .1em;
+}
+
+mjx-frac[atop] {
+  padding: 0 .12em;
+}
+
+mjx-frac[atop][delims] {
+  padding: 0;
+}
+
+mjx-dtable {
+  display: inline-table;
+  width: 100%;
+}
+
+mjx-dtable > mjx-line, mjx-dtable > mjx-row {
+  font-size: 2000%;
+}
+
+mjx-dbox {
+  display: block;
+  font-size: 5%;
+}
+
+mjx-num {
+  display: block;
+  text-align: center;
+}
+
+mjx-den {
+  display: block;
+  text-align: center;
+}
+
+mjx-mfrac[bevelled] > mjx-num {
+  display: inline-block;
+}
+
+mjx-mfrac[bevelled] > mjx-den {
+  display: inline-block;
+}
+
+mjx-den[align="right"], mjx-num[align="right"] {
+  text-align: right;
+}
+
+mjx-den[align="left"], mjx-num[align="left"] {
+  text-align: left;
+}
+
+mjx-nstrut {
+  display: inline-block;
+  height: .054em;
+  width: 0;
+  vertical-align: -.054em;
+}
+
+mjx-nstrut[type="d"] {
+  height: .217em;
+  vertical-align: -.217em;
+}
+
+mjx-dstrut {
+  display: inline-block;
+  height: .505em;
+  width: 0;
+}
+
+mjx-dstrut[type="d"] {
+  height: .726em;
+}
+
+mjx-line {
+  display: block;
+  box-sizing: border-box;
+  min-height: 1px;
+  height: .06em;
+  border-top: .075em solid;
+  margin: .06em -.1em;
+  overflow: hidden;
+}
+
+mjx-line[type="d"] {
+  margin: .18em -.1em;
+}
+
 mjx-mrow {
   display: inline-block;
   text-align: left;
@@ -16468,6 +16598,31 @@ mjx-mtable[side="right"] mjx-labels {
   min-width: 100%;
 }
 
+mjx-mlabeledtr {
+  display: table-row;
+  text-align: left;
+}
+
+mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
+  vertical-align: top;
+}
+
+mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
+  vertical-align: middle;
+}
+
+mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
+  vertical-align: bottom;
+}
+
+mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
+  vertical-align: baseline;
+}
+
+mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
+  vertical-align: .25em;
+}
+
 mjx-mtr {
   display: table-row;
   text-align: left;
@@ -16558,350 +16713,6 @@ mjx-mspace {
   text-align: left;
 }
 
-mjx-mover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-mover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
-  display: block;
-  text-align: left;
-}
-
-mjx-msup {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
-  margin-left: -0.576em;
-  letter-spacing: -0.182em;
-}
-
-mjx-stretchy-h.mjx-c2015 > mjx-ext {
-  padding: 0.27em 0 0 0;
-}
-
-mjx-c.mjx-c4D {
-  padding: 0.683em 0.917em 0 0;
-}
-
-mjx-c.mjx-c58 {
-  padding: 0.683em 0.75em 0 0;
-}
-
-mjx-c.mjx-c2203 {
-  padding: 0.684em 0.556em 0 0;
-}
-
-mjx-c.mjx-c394 {
-  padding: 0.716em 0.833em 0 0;
-}
-
-mjx-c.mjx-c7B.NCM-S5 {
-  padding: 1.3em 0.707em 0.8em 0;
-}
-
-mjx-c.mjx-c3E {
-  padding: 0.547em 0.778em 0.047em 0;
-}
-
-mjx-c.mjx-c2B.NCM-M {
-  padding: 0.531em 0.525em 0 0;
-}
-
-mjx-c.mjx-c5B {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c5D {
-  padding: 0.75em 0.278em 0.25em 0;
-}
-
-mjx-c.mjx-c2026 {
-  padding: 0.106em 0.837em 0 0;
-}
-
-mjx-c.mjx-c1D45D {
-  padding: 0.442em 0.503em 0.194em 0;
-}
-
-mjx-c.mjx-c36 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c1D671.NCM-M {
-  padding: 0.611em 0.525em 0 0;
-}
-
-mjx-c.mjx-c4F {
-  padding: 0.705em 0.778em 0.022em 0;
-}
-
-mjx-c.mjx-c52 {
-  padding: 0.683em 0.736em 0.022em 0;
-}
-
-mjx-c.mjx-c2295 {
-  padding: 0.591em 0.782em 0.093em 0;
-}
-
-mjx-c.mjx-c22EF {
-  padding: 0.303em 0.776em 0 0;
-}
-
-mjx-c.mjx-c1D446 {
-  padding: 0.705em 0.645em 0.022em 0;
-}
-
-mjx-c.mjx-c2200 {
-  padding: 0.688em 0.666em 0 0;
-}
-
-mjx-c.mjx-c1D45E {
-  padding: 0.442em 0.452em 0.194em 0;
-}
-
-mjx-c.mjx-c2282 {
-  padding: 0.543em 0.778em 0.043em 0;
-}
-
-mjx-c.mjx-c2209 {
-  padding: 0.73em 0.667em 0.23em 0;
-}
-
-mjx-c.mjx-c1D693.NCM-M {
-  padding: 0.605em 0.525em 0.228em 0;
-}
-
-mjx-c.mjx-c1D69E.NCM-M {
-  padding: 0.431em 0.525em 0.006em 0;
-}
-
-mjx-c.mjx-c39 {
-  padding: 0.666em 0.5em 0.022em 0;
-}
-
-mjx-c.mjx-c2032.NCM-V {
-  padding: 0.549em 0.407em 0 0;
-}
-
-mjx-c.mjx-c3A {
-  padding: 0.431em 0.278em 0 0;
-}
-
-mjx-c.mjx-c222A {
-  padding: 0.604em 0.667em 0.02em 0;
-}
-
-mjx-c.mjx-c1D442 {
-  padding: 0.705em 0.763em 0.022em 0;
-}
-
-mjx-c.mjx-c1D459 {
-  padding: 0.694em 0.298em 0.011em 0;
-}
-
-mjx-c.mjx-c1D45F {
-  padding: 0.442em 0.451em 0.011em 0;
-}
-
-mjx-c.mjx-c1D457 {
-  padding: 0.661em 0.412em 0.205em 0;
-}
-
-mjx-c.mjx-c1D45A {
-  padding: 0.442em 0.878em 0.011em 0;
-}
-
-mjx-c.mjx-c1D43A {
-  padding: 0.705em 0.786em 0.022em 0;
-}
-
-mjx-c.mjx-c4F.NCM-C {
-  padding: 0.686em 0.699em 0.018em 0;
-}
-
-mjx-c.mjx-c6C {
-  padding: 0.694em 0.278em 0 0;
-}
-
-mjx-c.mjx-c67 {
-  padding: 0.453em 0.5em 0.206em 0;
-}
-
-mjx-c.mjx-c2264 {
-  padding: 0.631em 0.778em 0.119em 0;
-}
-
-
-
-mjx-munderover {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-munderover:not([limits="false"]) {
-  padding-top: .1em;
-}
-
-mjx-munderover:not([limits="false"]) > mjx-over, mjx-munderover:not([limits="false"]) > mjx-box {
-  display: block;
-}
-
-mjx-munder {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-over {
-  text-align: left;
-}
-
-mjx-munder:not([limits="false"]) {
-  display: inline-table;
-}
-
-mjx-munder > mjx-row {
-  text-align: left;
-}
-
-mjx-under {
-  padding-bottom: .1em;
-}
-
-mjx-mfrac {
-  display: inline-block;
-  text-align: left;
-}
-
-mjx-frac {
-  display: inline-block;
-  vertical-align: 0.17em;
-  padding: 0 .22em;
-}
-
-mjx-frac[type="d"] {
-  vertical-align: .04em;
-}
-
-mjx-frac[delims] {
-  padding: 0 .1em;
-}
-
-mjx-frac[atop] {
-  padding: 0 .12em;
-}
-
-mjx-frac[atop][delims] {
-  padding: 0;
-}
-
-mjx-dtable {
-  display: inline-table;
-  width: 100%;
-}
-
-mjx-dtable > mjx-line, mjx-dtable > mjx-row {
-  font-size: 2000%;
-}
-
-mjx-dbox {
-  display: block;
-  font-size: 5%;
-}
-
-mjx-num {
-  display: block;
-  text-align: center;
-}
-
-mjx-den {
-  display: block;
-  text-align: center;
-}
-
-mjx-mfrac[bevelled] > mjx-num {
-  display: inline-block;
-}
-
-mjx-mfrac[bevelled] > mjx-den {
-  display: inline-block;
-}
-
-mjx-den[align="right"], mjx-num[align="right"] {
-  text-align: right;
-}
-
-mjx-den[align="left"], mjx-num[align="left"] {
-  text-align: left;
-}
-
-mjx-nstrut {
-  display: inline-block;
-  height: .054em;
-  width: 0;
-  vertical-align: -.054em;
-}
-
-mjx-nstrut[type="d"] {
-  height: .217em;
-  vertical-align: -.217em;
-}
-
-mjx-dstrut {
-  display: inline-block;
-  height: .505em;
-  width: 0;
-}
-
-mjx-dstrut[type="d"] {
-  height: .726em;
-}
-
-mjx-line {
-  display: block;
-  box-sizing: border-box;
-  min-height: 1px;
-  height: .06em;
-  border-top: .075em solid;
-  margin: .06em -.1em;
-  overflow: hidden;
-}
-
-mjx-line[type="d"] {
-  margin: .18em -.1em;
-}
-
-mjx-mlabeledtr {
-  display: table-row;
-  text-align: left;
-}
-
-mjx-mlabeledtr[rowalign="top"] > mjx-mtd {
-  vertical-align: top;
-}
-
-mjx-mlabeledtr[rowalign="center"] > mjx-mtd {
-  vertical-align: middle;
-}
-
-mjx-mlabeledtr[rowalign="bottom"] > mjx-mtd {
-  vertical-align: bottom;
-}
-
-mjx-mlabeledtr[rowalign="baseline"] > mjx-mtd {
-  vertical-align: baseline;
-}
-
-mjx-mlabeledtr[rowalign="axis"] > mjx-mtd {
-  vertical-align: .25em;
-}
-
 mjx-stretchy-v.mjx-c7B > mjx-beg {
   width: 0.902em;
   margin: 0.75em auto -0.75em;
@@ -16978,8 +16789,24 @@ mjx-c.mjx-c1D434 {
   padding: 0.716em 0.75em 0 0;
 }
 
+mjx-c.mjx-c222A {
+  padding: 0.604em 0.667em 0.02em 0;
+}
+
 mjx-c.mjx-c1D435 {
   padding: 0.683em 0.759em 0 0;
+}
+
+mjx-c.mjx-c5B {
+  padding: 0.75em 0.278em 0.25em 0;
+}
+
+mjx-c.mjx-c39 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c5D {
+  padding: 0.75em 0.278em 0.25em 0;
 }
 
 mjx-c.mjx-c2211.NCM-LO {
@@ -16990,12 +16817,40 @@ mjx-c.mjx-c2265 {
   padding: 0.631em 0.778em 0.119em 0;
 }
 
+mjx-c.mjx-c1D459 {
+  padding: 0.694em 0.298em 0.011em 0;
+}
+
+mjx-c.mjx-c1D45F {
+  padding: 0.442em 0.451em 0.011em 0;
+}
+
+mjx-c.mjx-c3E {
+  padding: 0.547em 0.778em 0.047em 0;
+}
+
+mjx-c.mjx-c4F.NCM-C {
+  padding: 0.686em 0.699em 0.018em 0;
+}
+
+mjx-c.mjx-c6C {
+  padding: 0.694em 0.278em 0 0;
+}
+
+mjx-c.mjx-c67 {
+  padding: 0.453em 0.5em 0.206em 0;
+}
+
 mjx-c.mjx-c1D6A0.NCM-M {
   padding: 0.431em 0.525em 0.004em 0;
 }
 
 mjx-c.mjx-c1D68A.NCM-M {
   padding: 0.44em 0.525em 0.006em 0;
+}
+
+mjx-c.mjx-c1D69E.NCM-M {
+  padding: 0.431em 0.525em 0.006em 0;
 }
 
 mjx-c.mjx-c3A.NCM-M {
@@ -17010,8 +16865,20 @@ mjx-c.mjx-c1D451 {
   padding: 0.694em 0.52em 0.011em 0;
 }
 
+mjx-c.mjx-c1D457 {
+  padding: 0.661em 0.412em 0.205em 0;
+}
+
 mjx-c.mjx-c1D454 {
   padding: 0.442em 0.477em 0.205em 0;
+}
+
+mjx-c.mjx-c2032.NCM-V {
+  padding: 0.549em 0.407em 0 0;
+}
+
+mjx-c.mjx-c1D45A {
+  padding: 0.442em 0.878em 0.011em 0;
 }
 
 mjx-c.mjx-cA0 {
@@ -17034,6 +16901,10 @@ mjx-c.mjx-c1D690.NCM-M {
   padding: 0.442em 0.525em 0.229em 0;
 }
 
+mjx-c.mjx-c2264 {
+  padding: 0.631em 0.778em 0.119em 0;
+}
+
 mjx-c.mjx-c1D438 {
   padding: 0.68em 0.766em 0 0;
 }
@@ -17046,8 +16917,58 @@ mjx-c.mjx-c1D460 {
   padding: 0.442em 0.469em 0.011em 0;
 }
 
+mjx-c.mjx-c2026 {
+  padding: 0.106em 0.837em 0 0;
+}
+
 mjx-c.mjx-c1D68D.NCM-M {
   padding: 0.611em 0.525em 0.006em 0;
+}
+
+
+
+mjx-c.mjx-c1D441 {
+  padding: 0.683em 0.881em 0 0;
+}
+
+mjx-c.mjx-c1D452 {
+  padding: 0.442em 0.466em 0.011em 0;
+}
+
+mjx-c.mjx-c25 {
+  padding: 0.75em 0.833em 0.056em 0;
+}
+
+mjx-c.mjx-c3C {
+  padding: 0.547em 0.778em 0.052em 0;
+}
+
+mjx-c.mjx-c36 {
+  padding: 0.666em 0.5em 0.022em 0;
+}
+
+mjx-c.mjx-c22C5 {
+  padding: 0.303em 0.278em 0 0;
+}
+
+mjx-c.mjx-c1D69F.NCM-M {
+  padding: 0.431em 0.525em 0.004em 0;
+}
+
+mjx-c.mjx-c1D696.NCM-M {
+  padding: 0.437em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D458 {
+  padding: 0.694em 0.521em 0.011em 0;
+}
+
+mjx-c.mjx-c1D463 {
+  padding: 0.442em 0.485em 0.011em 0;
+}
+
+mjx-c.mjx-c1D462 {
+  padding: 0.442em 0.572em 0.011em 0;
 }
 
 
@@ -17164,10 +17085,6 @@ mjx-stretchy-v.mjx-c5D > mjx-end {
   margin: 0 auto 0;
 }
 
-mjx-c.mjx-c25 {
-  padding: 0.75em 0.833em 0.056em 0;
-}
-
 mjx-c.mjx-c1D43F {
   padding: 0.684em 0.681em 0 0;
 }
@@ -17192,8 +17109,16 @@ mjx-c.mjx-c37 {
   padding: 0.676em 0.5em 0.022em 0;
 }
 
-mjx-c.mjx-c1D452 {
-  padding: 0.442em 0.466em 0.011em 0;
+mjx-c.mjx-c1D45E {
+  padding: 0.442em 0.452em 0.194em 0;
+}
+
+mjx-c.mjx-c7B.NCM-S5 {
+  padding: 1.3em 0.707em 0.8em 0;
+}
+
+mjx-c.mjx-c3A {
+  padding: 0.431em 0.278em 0 0;
 }
 
 mjx-c.mjx-c1D405 {
@@ -17212,12 +17137,8 @@ mjx-c.mjx-cA0.NCM-B {
   padding: 0 0.383em 0 0;
 }
 
-mjx-c.mjx-c1D458 {
-  padding: 0.694em 0.521em 0.011em 0;
-}
-
-mjx-c.mjx-c3C {
-  padding: 0.547em 0.778em 0.052em 0;
+mjx-c.mjx-c2200 {
+  padding: 0.688em 0.666em 0 0;
 }
 
 mjx-c.mjx-c1D40B {
@@ -17244,20 +17165,12 @@ mjx-c.mjx-c73 {
   padding: 0.448em 0.394em 0.011em 0;
 }
 
-mjx-c.mjx-c22C5 {
-  padding: 0.303em 0.278em 0 0;
-}
-
 mjx-c.mjx-c21 {
   padding: 0.716em 0.278em 0 0;
 }
 
 mjx-c.mjx-c63 {
   padding: 0.448em 0.444em 0.011em 0;
-}
-
-mjx-c.mjx-c1D441 {
-  padding: 0.683em 0.881em 0 0;
 }
 
 mjx-c.mjx-c1D440 {
@@ -17268,22 +17181,97 @@ mjx-c.mjx-c1D444 {
   padding: 0.705em 0.791em 0.194em 0;
 }
 
-
-
-mjx-c.mjx-c1D69F.NCM-M {
-  padding: 0.431em 0.525em 0.004em 0;
+mjx-c.mjx-c1D446 {
+  padding: 0.705em 0.645em 0.022em 0;
 }
 
-mjx-c.mjx-c1D696.NCM-M {
-  padding: 0.437em 0.525em 0 0;
+
+
+mjx-mover {
+  display: inline-block;
+  text-align: left;
 }
 
-mjx-c.mjx-c1D463 {
-  padding: 0.442em 0.485em 0.011em 0;
+mjx-mover:not([limits="false"]) {
+  padding-top: .1em;
 }
 
-mjx-c.mjx-c1D462 {
-  padding: 0.442em 0.572em 0.011em 0;
+mjx-mover:not([limits="false"]) > mjx-base, mjx-mover:not([limits="false"]) > mjx-over {
+  display: block;
+  text-align: left;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext > mjx-spacer {
+  margin-left: -0.576em;
+  letter-spacing: -0.182em;
+}
+
+mjx-stretchy-h.mjx-c2015 > mjx-ext {
+  padding: 0.27em 0 0 0;
+}
+
+mjx-c.mjx-c4D {
+  padding: 0.683em 0.917em 0 0;
+}
+
+mjx-c.mjx-c58 {
+  padding: 0.683em 0.75em 0 0;
+}
+
+mjx-c.mjx-c2203 {
+  padding: 0.684em 0.556em 0 0;
+}
+
+mjx-c.mjx-c394 {
+  padding: 0.716em 0.833em 0 0;
+}
+
+mjx-c.mjx-c2B.NCM-M {
+  padding: 0.531em 0.525em 0 0;
+}
+
+mjx-c.mjx-c1D45D {
+  padding: 0.442em 0.503em 0.194em 0;
+}
+
+mjx-c.mjx-c1D671.NCM-M {
+  padding: 0.611em 0.525em 0 0;
+}
+
+mjx-c.mjx-c4F {
+  padding: 0.705em 0.778em 0.022em 0;
+}
+
+mjx-c.mjx-c52 {
+  padding: 0.683em 0.736em 0.022em 0;
+}
+
+mjx-c.mjx-c2295 {
+  padding: 0.591em 0.782em 0.093em 0;
+}
+
+mjx-c.mjx-c22EF {
+  padding: 0.303em 0.776em 0 0;
+}
+
+mjx-c.mjx-c2282 {
+  padding: 0.543em 0.778em 0.043em 0;
+}
+
+mjx-c.mjx-c2209 {
+  padding: 0.73em 0.667em 0.23em 0;
+}
+
+mjx-c.mjx-c1D693.NCM-M {
+  padding: 0.605em 0.525em 0.228em 0;
+}
+
+mjx-c.mjx-c1D442 {
+  padding: 0.705em 0.763em 0.022em 0;
+}
+
+mjx-c.mjx-c1D43A {
+  padding: 0.705em 0.786em 0.022em 0;
 }
 
 
@@ -17517,18 +17505,6 @@ mjx-c.mjx-c223C {
 
 
 
-mjx-c.mjx-c1D461 {
-  padding: 0.626em 0.361em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c2192 {
-  padding: 0.51em 1em 0.01em 0;
-}
-
-
-
 mjx-c.mjx-c6B {
   padding: 0.694em 0.528em 0 0;
 }
@@ -17549,15 +17525,53 @@ mjx-c.mjx-c2F {
   padding: 0.75em 0.5em 0.25em 0;
 }
 
+mjx-c.mjx-c2192 {
+  padding: 0.51em 1em 0.01em 0;
+}
+
 mjx-c.mjx-c1D45C {
   padding: 0.442em 0.485em 0.011em 0;
 }
 
+mjx-c.mjx-c1D461 {
+  padding: 0.626em 0.361em 0.011em 0;
+}
 
+
+
+
+
+
+
+
+
+
+
+mjx-c.mjx-c1D44B {
+  padding: 0.683em 0.851em 0 0;
+}
+
+mjx-c.mjx-c1D44C {
+  padding: 0.683em 0.762em 0.001em 0;
+}
 
 mjx-c.mjx-c2A7D {
   padding: 0.634em 0.778em 0.134em 0;
 }
+
+mjx-c.mjx-c2204 {
+  padding: 0.789em 0.556em 0.105em 0;
+}
+
+mjx-c.mjx-c2228 {
+  padding: 0.601em 0.667em 0.02em 0;
+}
+
+mjx-c.mjx-c2227 {
+  padding: 0.602em 0.667em 0.02em 0;
+}
+
+
 
 mjx-c.mjx-c1D464 {
   padding: 0.442em 0.716em 0.011em 0;
@@ -17569,10 +17583,6 @@ mjx-c.mjx-c1D43E {
 
 mjx-c.mjx-c1D707 {
   padding: 0.442em 0.603em 0.216em 0;
-}
-
-mjx-c.mjx-c2227 {
-  padding: 0.602em 0.667em 0.02em 0;
 }
 
 mjx-c.mjx-c1D7F6.NCM-M {
@@ -17601,24 +17611,6 @@ mjx-c.mjx-c20 {
 
 mjx-c.mjx-c62 {
   padding: 0.694em 0.556em 0.011em 0;
-}
-
-
-
-mjx-c.mjx-c1D44B {
-  padding: 0.683em 0.851em 0 0;
-}
-
-mjx-c.mjx-c1D44C {
-  padding: 0.683em 0.762em 0.001em 0;
-}
-
-mjx-c.mjx-c2204 {
-  padding: 0.789em 0.556em 0.105em 0;
-}
-
-mjx-c.mjx-c2228 {
-  padding: 0.601em 0.667em 0.02em 0;
 }
 
 
@@ -17689,10 +17681,6 @@ mjx-c.mjx-c220F {
 
 
 
-
-
-
-
 mjx-c.mjx-c28.NCM-M {
   padding: 0.694em 0.525em 0.082em 0;
 }
@@ -17708,6 +17696,10 @@ mjx-c.mjx-c76 {
 mjx-c.mjx-c3F {
   padding: 0.705em 0.472em 0 0;
 }
+
+
+
+
 
 
 
@@ -17840,8 +17832,8 @@ mjx-c.mjx-c3F {
             矩阵快速幂 <span class="tag-count">(1)</span>
           </a>
         
-          <a href="/blog/tags/Tarjan/" class="widget-tag-pill">
-            塔扬算法 <span class="tag-count">(1)</span>
+          <a href="/blog/tags/%E8%83%8C%E5%8C%85/" class="widget-tag-pill">
+            背包 <span class="tag-count">(1)</span>
           </a>
         
       </div>
